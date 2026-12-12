@@ -1,0 +1,12 @@
+# Add to requirements-training.txt for SAK, RADIO, VGGT and DA3.
+matplotlib==3.11.2
+timm==1.0.31
+huggingface-hub==0.36.2
+safetensors==0.8.0
+omegaconf==2.3.1
+PyYAML==6.0.3
+yacs==0.1.8
+transformers==4.57.1
+iopath==0.1.10
+addict==2.4.0
+easydict==1.14

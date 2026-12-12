@@ -1,0 +1,4 @@
+# Install CUDA-compatible torch separately; tested torch==2.7.1+cu128.
+numpy==1.26.4
+pillow==13.0.0
+einops==0.8.2

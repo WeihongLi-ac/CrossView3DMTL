@@ -1,0 +1,62 @@
+{
+  "training": {
+    "dataset": "nyudv2",
+    "val_dataset": [
+      "nyudv2"
+    ],
+    "image_size": [
+      448,
+      576
+    ],
+    "eval_min_depth": 0.5,
+    "eval_max_depth": 10,
+    "lr": 2e-05,
+    "batch_size": 4,
+    "weight_decay": 1e-06,
+    "workers": 4,
+    "seed": 0,
+    "summary_freq": 1000,
+    "save_latest_ckpt_freq": 1000,
+    "val_freq": 1000,
+    "num_steps": 40001,
+    "num_scales": 1,
+    "feature_channels": 128,
+    "upsample_factor": 4,
+    "attn_type": "swin",
+    "attn_splits_list": [
+      2
+    ],
+    "min_depth": 0.0001,
+    "max_depth": 10,
+    "num_depth_candidates": 128,
+    "pretrained_type": "dinov3",
+    "vit_type": "vitl",
+    "lowest_feature_resolution": 8,
+    "use_different_lr_for_pretrained": false,
+    "lr_pretrained": 1e-05,
+    "mtl_segmentation_class_num": 40,
+    "mtl_segmentation_loss_weight": 1.0,
+    "mtl_segmentation_warmup_steps": null,
+    "mtl_edge": true,
+    "mtl_edge_loss_weight": 50.0,
+    "mtl_surface_normal": true,
+    "mtl_surface_normal_loss_weight": 10.0,
+    "multi_view_3D_awareness": true,
+    "threeD_aware_branch": true,
+    "threeD_aware_depth_loss_weight": 1.0,
+    "threeD_aware_depth_grad_loss_weight": 0.0,
+    "use_bidirectional_loss": false,
+    "mtl_human_parts": false,
+    "mtl_human_parts_loss_weight": 1.0,
+    "mtl_saliency": false,
+    "mtl_saliency_loss_weight": 1.0,
+    "depth_loss_weight": 1.0,
+    "depth_grad_loss_weight": 0.0,
+    "rescale_depth_values": true,
+    "inference_size": [
+      448,
+      576
+    ],
+    "number_of_frames": 2
+  }
+}

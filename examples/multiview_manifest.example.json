@@ -1,0 +1,11 @@
+{
+  "samples": [
+    {
+      "scene": "example_scene",
+      "views": [
+        {"image": "data/view0.png", "camera": "data/camera0.npy"},
+        {"image": "data/view1.png", "camera": "data/camera1.npy"}
+      ]
+    }
+  ]
+}

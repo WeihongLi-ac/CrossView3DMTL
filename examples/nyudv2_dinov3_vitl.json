@@ -1,0 +1,24 @@
+{
+  "model": {
+    "model_mode": "auto",
+    "dataset_name": "nyudv2",
+    "image_size": [448, 576],
+    "pretrained_type": "dinov3",
+    "vit_type": "vitl",
+    "feature_channels": 128,
+    "num_depth_candidates": 128,
+    "mtl_depth": true,
+    "mtl_segmentation": true,
+    "segmentation_class": 40,
+    "mtl_edge": true,
+    "mtl_normal": true,
+    "threeD_aware_branch": true
+  },
+  "inference": {
+    "min_depth": 0.0001,
+    "max_depth": 10.0,
+    "pred_inverse_depth": false,
+    "attn_type": "swin",
+    "attn_splits": 2
+  }
+}

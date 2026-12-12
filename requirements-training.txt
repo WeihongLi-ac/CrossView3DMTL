@@ -1,0 +1,6 @@
+# torch/torchvision CUDA wheels are installed separately.
+-r requirements.txt
+scipy==1.17.1
+scikit-image==0.26.0
+opencv-python-headless==4.11.0.86
+tqdm==4.70.1
